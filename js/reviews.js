@@ -1,11 +1,12 @@
 const reviews = [
-  {
-    name: "Jack Robertson",
-    avatar: "images/JackRobertson.png",
-    stars: 5,
-    date: "06-24-2025",
-    text: "My wife and I are extremely pleased with the services provided by this company and especially those of Katie. She is very efficient, going the extra mile and making suggestions that she could help with. To top it off, she has a enormously friendly personality and it is a joy to have her in our home."
-  },
+  // Hidden Dec 2026 (kept for later)
+  // {
+  //   name: "Jack Robertson",
+  //   avatar: "images/JackRobertson.png",
+  //   stars: 5,
+  //   date: "06-24-2025",
+  //   text: "My wife and I are extremely pleased with the services provided by this company and especially those of Katie. She is very efficient, going the extra mile and making suggestions that she could help with. To top it off, she has a enormously friendly personality and it is a joy to have her in our home."
+  // },
   {
     name: "Julie Norden",
     avatar: "images/JulieNorden.png",
@@ -37,20 +38,22 @@ const reviews = [
   },
  
   
-  {
-    name: "Tania Smart",
-    avatar: "images/TaniaSmart.png",
-    stars: 5,
-    date: "04-08-2023",
-    text: "Super impressed with our experience, felt great value for money and would definitely book again!<br><br><strong>Positive</strong><br>Punctuality, Quality, Professionalism, Value<br><br><strong>Services</strong><br>General housekeeping"
-  },  
-  {
-    name: "Natassia Hole",
-    avatar: "images/NatassiaHole.png",
-    stars: 5,
-    date: "11-01-2024",
-    text: "Lesia and Molly were amazing! So friendly and efficient and they were very kind to my dogs as well. My house feels cleaner than it has in a long time. So very satisfied - I will definitely use them again!!"
-  },
+  // Hidden Dec 2026 (kept for later)
+  // {
+  //   name: "Tania Smart",
+  //   avatar: "images/TaniaSmart.png",
+  //   stars: 5,
+  //   date: "04-08-2023",
+  //   text: "Super impressed with our experience, felt great value for money and would definitely book again!<br><br><strong>Positive</strong><br>Punctuality, Quality, Professionalism, Value<br><br><strong>Services</strong><br>General housekeeping"
+  // },  
+  // Hidden Dec 2026 (kept for later)
+  // {
+  //   name: "Natassia Hole",
+  //   avatar: "images/NatassiaHole.png",
+  //   stars: 5,
+  //   date: "11-01-2024",
+  //   text: "Lesia and Molly were amazing! So friendly and efficient and they were very kind to my dogs as well. My house feels cleaner than it has in a long time. So very satisfied - I will definitely use them again!!"
+  // },
   {
     name: "Carey Zacharias",
     avatar: "images/CareyZacharias.png",
@@ -152,6 +155,78 @@ const reviews = [
     date: "03-28-2026",
     text: "I am in the process of moving and needed help cleaning a few things before I left. Tidy Fox cleaning arrived on time, knew exactly what needed to be done and got to work immediately.  They were both kind, efficient, and did an amazing job!  I would without a doubt recommend Tidy Fox cleaning services to help with your cleaning needs.  Thank you"
   },
+
+  {
+    name: "Gillian Gaiser",
+    avatar: "images/GillianGaiser.png",
+    stars: 5,
+    date: "10-14-2026",
+    text: "Kindra and Claire have been doing a monthly clean for me now for many months and I love having a fresh, beautifully clean home after their visit. I am a senior and really appreciate how friendly, flexible and thoughtful they are as well as being very efficient and on time. They willingly and cheerfully do the tasks I am no longer able to do in addition to my regular monthly clean. This is the first time I have ever been impressed enough with a cleaning service to give a recommendation but I can thoroughly recommend Kindra and Claire and Tidy Fox to anyone looking for a great cleaning experience."
+  },
+
+  {
+    name: "Emma",
+    avatar: "images/Emma.png",
+    stars: 5,
+    date: "10-19-2026",
+    text: "Great cleaning services! Adara and Dalma did a wonderful job cleaning what would have taken me a week in only a few hours! They were meticulous and very courteous. We have allergies, and they were very accommodating. The website is also very easy to navigate and convenient for scheduling. I look forward to getting regular cleaning services from Tidy Fox Cleaning in the future! Thank you!!"
+  },
+
+  {
+    name: "Amneet S.",
+    avatar: "images/AmneetS.png",
+    stars: 5,
+    date: "08-2026",
+    text: "We've been using Tidy Fox for over 3 years and couldn't be happier. Lesia and her team are friendly and reliable, and super thorough and thoughtful with their cleans. Communication is always easy, and they consistently do a fantastic job. Highly recommend 😊"
+  },
+
+  {
+    name: "Dan Kay",
+    avatar: "images/DanKay.png",
+    stars: 5,
+    date: "08-04-2026",
+    text: "Absolutely amazing team came out and did a VERY thorough move-out clean!!! Tons of attention to detail and due diligence was so appreciated. You guys were easy to work with, dedicated, hardworking, and so open to feedback. Thanks to the A-team (Adara, Lauren, Tina) - appreciated working with you three!!!"
+  },
+
+  {
+    name: "Catherine Skelly",
+    avatar: "images/CatherineSkelly.png",
+    stars: 5,
+    date: "08-29-2026",
+    text: "Hired them for a walls, surfaces and baseboard cleaning. Went above and beyond and were very friendly and efficient. Highly recommended."
+  },
+
+  {
+    name: "susan garrett",
+    avatar: "images/SusanGarrett.png",
+    stars: 5,
+    date: "08-2026",
+    text: "Tidy Fox was fantastic. Kindra and Claire did an excellent job. They went above and beyond. I would highly recommend Tidy Fox."
+  },
+
+  {
+    name: "Alia Dunnill",
+    avatar: "images/AliaDunnill.png",
+    stars: 5,
+    date: "08-31-2026",
+    text: "amazing job! Used for a move out clean and they left it spotless in under a few hours!!"
+  },
+
+  {
+    name: "Willow Bertenthal",
+    avatar: "images/WillowBertenthal.png",
+    stars: 5,
+    date: "08-28-2026",
+    text: "Super pleased with the work that Claire and Kindra did today. Major load of my mind for a dinner party tomorrow to have them do a super deep clean of the kitchen and bathroom. Have already booked them for next month and plan to make it a regular thing."
+  },
+
+  {
+    name: "Brandon Doetze",
+    avatar: "images/BrandonDoetze.png",
+    stars: 5,
+    date: "07-24-2026",
+    text: "Dalma and Adara did a fantastic job! Looking forward to our next service :)"
+  }
   // Add more review objects here
 ];
 
