@@ -198,21 +198,23 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 2.5rem 2rem 2rem 2rem;
+  padding: 2.5rem 2rem 2.75rem 2rem;
   max-width: 1800px;
   margin: 0 auto;
   gap: 3rem;
+  overflow: visible;
 }
 
 .hero-content {
-  flex: 1.2;
-  max-width: 700px;
+  flex: 1.35;
+  max-width: 760px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
   overflow: visible;
   position: relative;
+  min-width: 0;
 }
 
 .hero-content h1 {
@@ -252,28 +254,51 @@ nav {
 .hero-cta-with-award {
   display: flex;
   flex-direction: row;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 1.15rem;
+  align-items: center; /* vertically center badge vs CTA block */
+  justify-content: flex-start; /* left edge lines up with hero headings */
+  gap: 1.2rem;
   width: 100%;
+  max-width: 100%;
   margin-top: 1.5rem;
+  padding-bottom: 0.5rem; /* keep caption clear of hero bottom */
   box-sizing: border-box;
   overflow: visible;
 }
 
 .hero-cta-with-award .cta-stack {
-  width: auto;
+  /* Left edge matches headings; shrink only if needed so the button
+     never bleeds past the hero padding / into the viewport edge. */
   flex: 0 1 auto;
+  width: max-content;
+  max-width: calc(100% - 11.75rem); /* reserve badge + gap */
   min-width: 0;
   margin-top: 0;
-  align-items: center;
+  margin-left: 0;
+  padding-left: 0;
+  align-items: center; /* keep quote/button/phone/rating centered on themselves */
+  box-sizing: border-box;
+}
+
+.hero-cta-with-award .booking-btn-link {
+  display: block;
+  max-width: 100%;
+}
+
+.hero-cta-with-award .hero-booking-btn {
+  max-width: 100%;
+  width: auto;
+  box-sizing: border-box;
+  /* Slightly tighter than the lone hero CTA so full label fits beside the badge */
+  font-size: clamp(1.05rem, 2vw, 1.65rem);
+  padding: clamp(0.65em, 1.2vw, 1em) clamp(1em, 2vw, 1.55em);
 }
 
 .hero-cta-with-award .award-badge {
   flex: 0 0 auto;
+  align-self: center;
   margin: 0;
   padding: 0;
-  max-width: 11.5rem;
+  max-width: 10.75rem;
   gap: 0.4rem;
 }
 
@@ -427,7 +452,7 @@ nav {
 }
 
 .award-badge-img {
-  width: 168px;
+  width: 160px;
   height: auto;
   max-width: 100%;
   display: block;
@@ -438,7 +463,7 @@ nav {
 
 .award-badge-caption {
   margin: 0;
-  max-width: 10.5rem;
+  max-width: 10.25rem;
   font-size: 0.72rem;
   font-weight: 600;
   line-height: 1.3;
@@ -448,24 +473,40 @@ nav {
 /* Keep CTAs + badge from crowding the photo on mid-width desktops */
 @media (max-width: 1200px) and (min-width: 769px) {
   .hero-section {
-    gap: 1.75rem;
+    gap: 1.5rem;
+  }
+
+  .hero-content {
+    flex: 1.45;
+    max-width: 720px;
   }
 
   .hero-cta-with-award {
-    gap: 0.85rem;
+    gap: 1.1rem;
   }
 
+  .hero-cta-with-award .cta-stack {
+    max-width: calc(100% - 10.75rem);
+  }
+
+  .hero-cta-with-award .award-badge,
   .award-badge {
-    max-width: 10rem;
+    max-width: 9.75rem;
   }
 
   .award-badge-img {
-    width: 150px;
+    width: 148px;
   }
 
   .award-badge-caption {
     max-width: 9.5rem;
     font-size: 0.68rem;
+  }
+
+  /* Keep full "Book Your Clean, Now" visible beside the badge */
+  .hero-cta-with-award .hero-booking-btn {
+    font-size: clamp(1rem, 1.9vw, 1.45rem);
+    padding: 0.7em 1.15em;
   }
 
   .hero-cta-with-award .hero-cta-note {
@@ -475,15 +516,28 @@ nav {
 
 @media (max-width: 1100px) and (min-width: 769px) {
   .hero-content {
-    max-width: 640px;
+    max-width: 700px;
+  }
+
+  .hero-cta-with-award .cta-stack {
+    max-width: calc(100% - 10.25rem);
+  }
+
+  .award-badge-img {
+    width: 140px;
+  }
+
+  .hero-cta-with-award .hero-booking-btn {
+    font-size: clamp(0.95rem, 1.7vw, 1.3rem);
+    padding: 0.65em 1em;
   }
 
   .hero-cta-with-award .hero-reviews {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
   }
 
   .hero-cta-with-award .hero-phone {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
   }
 }
 
