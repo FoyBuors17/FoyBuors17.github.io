@@ -387,19 +387,24 @@ nav {
   max-width: 720px;
   text-align: center;
   box-sizing: border-box;
+  overflow: visible;
 }
 
 .award-badge-link {
   display: inline-block;
   line-height: 0;
   text-decoration: none;
+  overflow: visible;
 }
 
 .award-badge-img {
-  width: 236px;
+  width: 256px;
   height: auto;
   max-width: 100%;
   display: block;
+  object-fit: contain;
+  overflow: visible;
+  border-radius: 0;
 }
 
 .award-badge-caption {
