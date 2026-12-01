@@ -374,6 +374,43 @@ nav {
 }
 
 
+/* ThreeBestRated award badge (home) */
+
+.award-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 1.25rem auto 1rem;
+  padding: 0.5rem 1.25rem 0.25rem;
+  max-width: 720px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.award-badge-link {
+  display: inline-block;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.award-badge-img {
+  width: 236px;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.award-badge-caption {
+  margin: 0;
+  max-width: 28rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #333;
+}
+
 /*Page break Business Partners*/
 
 
@@ -2392,6 +2429,17 @@ nav {
 
   .hero-image img {
     max-width: 100%;
+  }
+
+  .award-badge {
+    margin: 1rem auto 0.75rem;
+    padding: 0.25rem 1rem 0.15rem;
+    gap: 0.55rem;
+  }
+
+  .award-badge-caption {
+    font-size: 0.95rem;
+    max-width: 22rem;
   }
 
   /* Mobile Business Partners */
