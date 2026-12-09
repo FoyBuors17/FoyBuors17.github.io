@@ -3,7 +3,7 @@ const faqs = [
   {
     section: "general",
     question: "Can I book online?",
-    answer: "Absolutely! Our online booking system is available 24/7, allowing you to receive an instant quote, choose the cleaning service that's right for you, select your preferred date and time, and securely book your appointment in just a few minutes.<br><br>You can also customize your cleaning, add extras, set up recurring service, and manage your appointments online whenever it's convenient for you.<br><br>If you have questions or would rather speak with someone first, we're always happy to help by phone at <a href='tel:778-345-4369'>778-345-4369</a> or by email at <a href='mailto:tidyfox@hotmail.com'>tidyfox@hotmail.com</a>."
+    answer: "Absolutely! Our online booking system is available 24/7, allowing you to receive an instant quote, choose the cleaning service that's right for you, select your preferred date and time, and securely book your appointment in just a few minutes.<br><br>You can also customize your cleaning, add extras, set up recurring service, and manage your appointments online whenever it's convenient for you.<br><br>If you have questions or would rather speak with someone first, we're always happy to help by phone at <a href='tel:778-345-4369'>778-345-4369</a> or by email at <a href='mailto:info@TidyFox.ca'>info@TidyFox.ca</a>."
   },
   {
     section: "general",
@@ -28,7 +28,7 @@ const faqs = [
   {
     section: "general",
     question: "How far in advance should i book?",
-    answer: "We recommend booking as early as possible to secure your preferred date and time, especially for recurring cleanings, move-in/move-out cleans, and busy times of the year.<br><br>That said, our online booking system displays our live availability, so you can often book a cleaning with as little as 24 hours' notice. If you're looking for a last-minute appointment, check our online calendar or give us a call—we'll always do our best to fit you in whenever possible.<br><br>If you don't see a time that works for you, please contact us at <a href='tel:778-345-4369'>778-345-4369</a> or <a href='mailto:tidyfox@hotmail.com'>tidyfox@hotmail.com</a>. We may be able to accommodate your request or add you to our cancellation list."
+    answer: "We recommend booking as early as possible to secure your preferred date and time, especially for recurring cleanings, move-in/move-out cleans, and busy times of the year.<br><br>That said, our online booking system displays our live availability, so you can often book a cleaning with as little as 24 hours' notice. If you're looking for a last-minute appointment, check our online calendar or give us a call—we'll always do our best to fit you in whenever possible.<br><br>If you don't see a time that works for you, please contact us at <a href='tel:778-345-4369'>778-345-4369</a> or <a href='mailto:info@TidyFox.ca'>info@TidyFox.ca</a>. We may be able to accommodate your request or add you to our cancellation list."
   },
   {
     section: "general",
